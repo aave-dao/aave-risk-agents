@@ -3,7 +3,7 @@
 	url = https://github.com/foundry-rs/forge-std
 [submodule "lib/chaos-agents"]
 	path = lib/chaos-agents
-	url = https://github.com/ChaosLabsInc/chaos-agents
+	url = https://github.com/aave-dao/chaos-agents
 
 [submodule "lib/aave-helpers"]
 	path = lib/aave-helpers
