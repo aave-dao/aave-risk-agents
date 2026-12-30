@@ -1,6 +1,6 @@
 # Aave Risk Agents
 
-Aave-specific agent contracts for automated risk parameter updates via the [Chaos Agents](https://github.com/ChaosLabsInc/chaos-agents) middleware.
+Aave-specific agent contracts for automated risk parameter updates via the [Aave Agent Hub](https://github.com/aave-dao/aave-agent-hub) middleware.
 
 ## About
 
@@ -59,7 +59,7 @@ forge test
 
 ## Related documentation
 
-- [Chaos Agents middleware](https://github.com/ChaosLabsInc/chaos-agents)
+- [Aave Agent Hub middleware](https://github.com/aave-dao/aave-agent-hub)
 
 ## License
 

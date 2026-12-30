@@ -1,9 +1,9 @@
 [submodule "lib/forge-std"]
 	path = lib/forge-std
 	url = https://github.com/foundry-rs/forge-std
-[submodule "lib/chaos-agents"]
-	path = lib/chaos-agents
-	url = https://github.com/aave-dao/chaos-agents
+[submodule "lib/aave-agent-hub"]
+	path = lib/aave-agent-hub
+	url = https://github.com/aave-dao/aave-agent-hub
 
 [submodule "lib/aave-helpers"]
 	path = lib/aave-helpers
