@@ -1,0 +1,27 @@
+.gitmodules
+  s_dac9f24d8cb6ff::t_9b595736656de6 4-6
+README.md
+  s_dac9f24d8cb6ff::t_5c66be2eab7c2c 3,62
+foundry.lock
+  s_dac9f24d8cb6ff::t_fa6ce6c1f02e2f 2-4
+lib/aave-agent-hub
+  s_dac9f24d8cb6ff::t_8276a5b8b063fd 1
+remappings.txt
+  s_dac9f24d8cb6ff::t_3401f1b12a7632 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0555a5c07f6ea51878c15fe5f9ca64f5e9b35e2b",
+  "prompts": {},
+  "sessions": {
+    "s_dac9f24d8cb6ff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a08dd03c-e382-4058-af67-5887c9020df3",
+        "model": "unknown"
+      },
+      "human_author": "AyushKaul <ayushk.kaul3@gmail.com>"
+    }
+  }
+}
